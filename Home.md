@@ -1,1 +1,70 @@
-Welcome to the Repo-08 wiki!
+# Need Statement: Carrom Robot
+# Team Members
+* 1410 Harsh Goyal
+* 1439 Sattvik Kashinath Gurav
+* 1443 Amogh Kuber
+* 1455 Aneesh Amit Kaveri 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
