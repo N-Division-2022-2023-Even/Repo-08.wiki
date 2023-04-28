@@ -15,8 +15,21 @@ This device uses image processing to detect and classify the coins as black or w
 https://youtu.be/18IkxVzs_Zk
 It is a robot designed to play the game of carrom, and it strikes a coin with lasers and IR sensing technology. The slider initially lines up with the coin and pocket before hitting it with a laser.
 
-# List of some basic components required.
+# List of some basic components required
 
+| Sl.no | Components | Mechanism | Link |
+| -- | -- | -- | -- |
+| 1. | DC Motor | To control the movement. | https://youtu.be/G2WJvblxAGQ |
+| 2. | Servo motor | To set Angular Position. | https://youtu.be/y6Z6bilI6To |
+| 3. | Stepper motor | Computer-controlled stepper motors are used in motion-control and positioning systems. | https://youtu.be/bkqoKWP4Oy4 |
+| 4. | Single strand wire | For connection purpose. | ... |
+| 5. | DC Adapter | Type of external power supply. | ... |
+| 6. | Jumper wires | For connection purpose. | ... |
+| 7. | Buzzer | To produce alert sounds. | https://youtu.be/K8AnlUT0ng0 |
+| 8. | Arduino board | A microcontroller, can be used to control any mechanism. | ... |
+| 9. | Spring | To vary striking impact force acting on a striker. | https://youtu.be/Py7qnXtMIUA |
+| 10. | Sliders | To make the robot move on the edge of the carrom board. | ... |
+| 11. | IR sensor | To sense the carrom coin. | https://youtu.be/nF8z7RcEulk |
 
 
 
