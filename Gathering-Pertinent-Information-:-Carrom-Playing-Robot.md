@@ -8,11 +8,15 @@ Robots are also making a contribution to the world of indoor games and computer 
 There are currently some comparable robots that can play carrom utilizing a variety of methods, for instance:
 
 * Carrom Playing Robot
+
 https://youtu.be/zO7UWYddKAI
+
 This device uses image processing to detect and classify the coins as black or white before each move through the use of images taken through a webcam. It determines all feasible shots and chooses the best one using an algorithm! On the edge of the carrom board, the machine is mobile.
 
 * Laser-Guided Robot
+
 https://youtu.be/18IkxVzs_Zk
+
 It is a robot designed to play the game of carrom, and it strikes a coin with lasers and IR sensing technology. The slider initially lines up with the coin and pocket before hitting it with a laser.
 
 # List of some basic components required
